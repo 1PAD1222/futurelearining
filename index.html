@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#04152f">
+  <meta name="description" content="Future Leaders Coaching Centre, Laheriasarai - expert mentorship and academic excellence for Classes 8 to 12.">
+  <title>Future Leaders | Building Tomorrow's Leaders Today</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-mark">
+      <img src="assets/future-leaders-logo.jpeg" alt="">
+    </div>
+    <strong>FUTURE LEADERS</strong>
+    <div class="loader-line"><span></span></div>
+  </div>
+
+  <canvas id="particleCanvas" aria-hidden="true"></canvas>
+  <div class="noise" aria-hidden="true"></div>
+
+  <header class="site-header" id="siteHeader">
+    <a class="brand" href="#home" aria-label="Future Leaders home">
+      <img src="assets/future-leaders-logo.jpeg" alt="Future Leaders logo">
+      <span><strong>FUTURE LEADERS</strong><small>COACHING CENTRE</small></span>
+    </a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a class="active" href="#home">Home</a>
+      <a href="#batches">Batches</a>
+      <a href="#founder">Founder</a>
+      <a href="#features">Why FL</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn login-trigger" data-login="student" aria-label="Student login" title="Student login">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 21a8 8 0 0 0-16 0M12 13a5 5 0 1 0 0-10 5 5 0 0 0 0 10Z"/></svg>
+      </button>
+      <button class="btn btn-small admin-trigger" data-login="admin">Admin Login</button>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#home">Home</a><a href="#batches">Batches</a><a href="#founder">Founder</a>
+    <a href="#features">Why FL</a><a href="#contact">Contact</a>
+    <button class="btn login-trigger" data-login="student">Student Login</button>
+    <button class="btn btn-outline admin-trigger" data-login="admin">Admin Login</button>
+  </div>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-symbols" aria-hidden="true">
+        <span class="symbol symbol-a">E = mc²</span>
+        <span class="symbol symbol-b">∑ n²</span>
+        <span class="symbol symbol-c">H₂O</span>
+        <span class="symbol symbol-d">πr²</span>
+        <span class="symbol symbol-e">Δv / Δt</span>
+      </div>
+      <div class="hero-content reveal">
+        <div class="eyebrow"><span class="live-dot"></span> Admissions open for 2026–27</div>
+        <h1><span>FUTURE</span> LEADERS</h1>
+        <p class="hero-tagline">Building tomorrow's leaders <em>today.</em></p>
+        <p class="hero-copy">Classes 8th–12th <b>•</b> Expert Mentorship <b>•</b> Academic Excellence</p>
+        <div class="location-line">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          Laheriasarai, Darbhanga, Bihar
+        </div>
+        <div class="status-row">
+          <span><i class="green"></i> Offline classes running</span>
+          <span><i class="gold"></i> Online launching soon</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn" href="#batches">Explore Batches
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+          </a>
+          <button class="btn btn-outline enroll-trigger">Enroll Now</button>
+        </div>
+        <div class="trust-row">
+          <div><strong class="counter" data-target="11">0</strong><span>Years of<br>Teaching</span></div>
+          <div><strong class="counter" data-target="5">0</strong><span>Expert<br>Subjects</span></div>
+          <div><strong>8–12</strong><span>Classes<br>Covered</span></div>
+        </div>
+      </div>
+      <div class="hero-visual reveal delay-1">
+        <div class="orbit orbit-1"></div>
+        <div class="orbit orbit-2"></div>
+        <div class="orbit-icons" aria-hidden="true">
+          <span class="orbit-icon icon-book">📚</span>
+          <span class="orbit-icon icon-atom">⚛</span>
+          <span class="orbit-icon icon-flask">⚗</span>
+          <span class="orbit-icon icon-chart">↗</span>
+        </div>
+        <div class="logo-stage">
+          <div class="logo-halo"></div>
+          <img src="assets/future-leaders-logo.jpeg" alt="Future Leaders Coaching Centre">
+        </div>
+        <div class="rocket-wrap" aria-hidden="true">
+          <svg class="rocket" viewBox="0 0 64 96"><path class="rocket-body" d="M32 4C47 18 50 40 43 61H21C14 40 17 18 32 4Z"/><circle cx="32" cy="31" r="7"/><path d="m21 48-12 17 14-3M43 48l12 17-14-3"/><path class="flame" d="M25 64c1 13 7 25 7 25s6-12 7-25Z"/></svg>
+        </div>
+        <div class="mini-card score-card"><span>Student Growth</span><strong>+42%</strong><div><i></i></div></div>
+        <div class="mini-card rank-card"><b>🏆</b><span><strong>Academic</strong><small>Excellence</small></span></div>
+      </div>
+      <a class="scroll-cue" href="#batches" aria-label="Scroll to batches"><span></span> Discover</a>
+    </section>
+
+    <section class="section batches-section" id="batches">
+      <div class="section-heading reveal">
+        <div><span class="kicker">Choose your journey</span><h2>A batch for every <em>milestone.</em></h2></div>
+        <p>Focused learning paths designed for strong foundations, exam confidence, and measurable progress.</p>
+      </div>
+      <div class="batch-tabs reveal" role="tablist" aria-label="Filter batches">
+        <button class="active" data-filter="all">All Classes</button>
+        <button data-filter="foundation">Foundation</button>
+        <button data-filter="senior">Senior Secondary</button>
+      </div>
+      <div class="batch-grid">
+        <article class="batch-card reveal" data-category="foundation">
+          <div class="card-top"><span class="batch-icon cyan">🚀</span><span class="class-pill">CLASS 8</span></div>
+          <h3>Utkarsh <span>Batch</span></h3><p>Build curiosity, clarity, and a powerful academic base.</p>
+          <div class="price-line"><span>Offline</span><strong>₹2,000<small>/month</small></strong></div>
+          <div class="online-offer"><span>Online launch offer</span><strong>₹1</strong></div>
+          <div class="card-status"><span><i class="green"></i> Offline active</span><span><i class="gold"></i> Online soon</span></div>
+          <button class="card-link enroll-trigger" data-batch="Utkarsh Batch">View Batch <span>→</span></button>
+        </article>
+        <article class="batch-card reveal delay-1" data-category="foundation">
+          <div class="card-top"><span class="batch-icon green-bg">🌱</span><span class="class-pill">CLASS 9</span></div>
+          <h3>Navchetna <span>Batch</span></h3><p>Turn new concepts into lasting confidence and skill.</p>
+          <div class="price-line"><span>Offline</span><strong>₹2,000<small>/month</small></strong></div>
+          <div class="online-offer"><span>Online launch offer</span><strong>₹1</strong></div>
+          <div class="card-status"><span><i class="green"></i> Offline active</span><span><i class="gold"></i> Online soon</span></div>
+          <button class="card-link enroll-trigger" data-batch="Navchetna Batch">View Batch <span>→</span></button>
+        </article>
+        <article class="batch-card featured reveal delay-2" data-category="foundation">
+          <div class="popular-label">MOST POPULAR</div>
+          <div class="card-top"><span class="batch-icon gold-bg">🏆</span><span class="class-pill">CLASS 10</span></div>
+          <h3>Swarnim <span>Batch</span></h3><p>Board-focused mastery with structured revision and tests.</p>
+          <div class="price-line"><span>Offline</span><strong>₹2,500<small>/month</small></strong></div>
+          <div class="online-offer"><span>Online launch offer</span><strong>₹1</strong></div>
+          <div class="card-status"><span><i class="green"></i> Offline active</span><span><i class="gold"></i> Online soon</span></div>
+          <button class="card-link enroll-trigger" data-batch="Swarnim Batch">View Batch <span>→</span></button>
+        </article>
+        <article class="batch-card reveal" data-category="senior">
+          <div class="card-top"><span class="batch-icon violet-bg">📈</span><span class="class-pill">CLASS 11</span></div>
+          <h3>Pinnacle <span>Batch</span></h3><p>Rise into senior secondary subjects with expert guidance.</p>
+          <div class="price-line"><span>Offline</span><strong>₹2,500<small>/month</small></strong></div>
+          <div class="online-offer"><span>Online launch offer</span><strong>₹1</strong></div>
+          <div class="card-status"><span><i class="green"></i> Offline active</span><span><i class="gold"></i> Online soon</span></div>
+          <button class="card-link enroll-trigger" data-batch="Pinnacle Batch">View Batch <span>→</span></button>
+        </article>
+        <article class="batch-card reveal delay-1" data-category="senior">
+          <div class="card-top"><span class="batch-icon blue-bg">♾</span><span class="class-pill">CLASS 12</span></div>
+          <h3>Infinity <span>Batch</span></h3><p>Complete board preparation for a future without limits.</p>
+          <div class="price-line"><span>Offline</span><strong>₹2,500<small>/month</small></strong></div>
+          <div class="online-offer"><span>Online launch offer</span><strong>₹1</strong></div>
+          <div class="card-status"><span><i class="green"></i> Offline active</span><span><i class="gold"></i> Online soon</span></div>
+          <button class="card-link enroll-trigger" data-batch="Infinity Batch">View Batch <span>→</span></button>
+        </article>
+        <article class="online-card reveal delay-2" data-category="senior">
+          <div class="signal"><span></span><span></span><span></span></div>
+          <span class="kicker">The next classroom</span>
+          <h3>Online Classes</h3>
+          <p>Live learning, class recordings, notes, tests, and performance insights are being prepared.</p>
+          <div class="coming-badge"><i class="gold"></i> Coming soon</div>
+          <button class="notify-trigger">Notify me at launch →</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="founder-section" id="founder">
+      <div class="founder-photo reveal">
+        <div class="portrait-frame">
+          <img src="assets/dr-nikhil-kumar.jpeg" alt="Dr. Nikhil Kumar, Founder and Educator">
+          <span class="portrait-ring"></span>
+        </div>
+        <div class="experience-badge"><strong class="counter" data-target="11">0</strong><span>Years of<br>teaching</span></div>
+        <div class="quote-chip">“Every student can lead.”</div>
+      </div>
+      <div class="founder-copy reveal delay-1">
+        <span class="kicker">Meet your mentor</span>
+        <h2>Dr. Nikhil <em>Kumar</em></h2>
+        <p class="founder-role">Founder • Educator • Academic Mentor</p>
+        <blockquote>“Education becomes powerful when a student learns not just what to think, but how to think.”</blockquote>
+        <div class="qualification-grid">
+          <div><span>01</span><p><strong>Ph.D.</strong>Education</p></div>
+          <div><span>02</span><p><strong>M.Sc.</strong>Chemistry</p></div>
+          <div><span>03</span><p><strong>STET</strong>Qualified</p></div>
+          <div><span>04</span><p><strong>CTET</strong>Qualified</p></div>
+        </div>
+        <div class="subjects">
+          <span>Mathematics</span><span>Physics</span><span>Chemistry</span><span>Biology</span><span>English</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section features-section" id="features">
+      <div class="section-heading centered reveal">
+        <div><span class="kicker">The Future Leaders method</span><h2>Learning that moves you <em>forward.</em></h2></div>
+        <p>Everything a student needs to understand deeply, practice consistently, and perform confidently.</p>
+      </div>
+      <div class="features-grid">
+        <article class="feature reveal"><span>⚡</span><div><h3>Smart Learning</h3><p>Visual, interactive methods that make difficult ideas easier to grasp.</p></div></article>
+        <article class="feature reveal delay-1"><span>📚</span><div><h3>Concept-Based Teaching</h3><p>Strong fundamentals before shortcuts, formulas, and exam technique.</p></div></article>
+        <article class="feature reveal delay-2"><span>🎯</span><div><h3>Regular Assessments</h3><p>Frequent tests that turn preparation into focused improvement.</p></div></article>
+        <article class="feature reveal"><span>🧠</span><div><h3>Expert Mentorship</h3><p>Personal guidance to solve doubts and build better study habits.</p></div></article>
+        <article class="feature reveal delay-1"><span>📈</span><div><h3>Performance Tracking</h3><p>Clear progress reviews that reveal strengths and next priorities.</p></div></article>
+        <article class="feature reveal delay-2"><span>🏆</span><div><h3>Academic Excellence</h3><p>A culture of discipline, confidence, curiosity, and high standards.</p></div></article>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="contact-inner">
+        <div class="contact-copy reveal">
+          <span class="kicker">Begin your journey</span>
+          <h2>Your next chapter starts <em>here.</em></h2>
+          <p>Visit the centre, speak with our team, or reserve a place in your class batch.</p>
+          <div class="contact-list">
+            <a href="https://maps.google.com/?q=Teachers+Colony+Barheta+Road+Laheriasarai+Darbhanga+Bihar" target="_blank" rel="noopener">
+              <span>⌖</span><p><small>VISIT US</small>Teachers Colony, Barheta Road,<br>Laheriasarai, Darbhanga, Bihar</p>
+            </a>
+            <a href="tel:+919155557670"><span>☎</span><p><small>CALL US</small>+91 91555 57670</p></a>
+            <a href="mailto:teachingadda12345@gmail.com"><span>✉</span><p><small>EMAIL US</small>teachingadda12345@gmail.com</p></a>
+          </div>
+          <button class="btn enroll-trigger">Reserve Your Seat <span>→</span></button>
+        </div>
+        <div class="map-wrap reveal delay-1">
+          <iframe title="Map showing Future Leaders in Laheriasarai, Darbhanga" src="https://www.google.com/maps?q=Teachers%20Colony%2C%20Barheta%20Road%2C%20Laheriasarai%2C%20Darbhanga%2C%20Bihar&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <div class="map-label"><img src="assets/future-leaders-logo.jpeg" alt=""><span><strong>Future Leaders</strong><small>Coaching Centre</small></span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand" href="#home"><img src="assets/future-leaders-logo.jpeg" alt=""><span><strong>FUTURE LEADERS</strong><small>COACHING CENTRE</small></span></a>
+    <p>Building tomorrow's leaders today.</p>
+    <div class="footer-links"><a href="#batches">Batches</a><a href="#founder">Founder</a><button class="login-trigger" data-login="student">Student Login</button></div>
+    <small>© 2026 Future Leaders Coaching Centre. All rights reserved.</small>
+  </footer>
+
+  <div class="modal" id="loginModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-panel">
+      <button class="modal-close" data-close-modal aria-label="Close">×</button>
+      <div class="modal-logo"><img src="assets/future-leaders-logo.jpeg" alt=""></div>
+      <span class="kicker" id="modalKicker">Student portal</span>
+      <h2 id="modalTitle">Welcome back</h2>
+      <p id="modalSubtitle">Your classes, notes, and progress — all in one place.</p>
+      <form id="loginForm">
+        <label>Phone number or email<input type="text" placeholder="Enter your details" required></label>
+        <label>Password<input type="password" placeholder="Enter your password" required></label>
+        <div class="form-row"><label class="checkbox"><input type="checkbox"> Remember me</label><button type="button">Forgot password?</button></div>
+        <button class="btn" type="submit">Continue to Portal <span>→</span></button>
+      </form>
+      <div class="soon-note"><i class="gold"></i><span><strong>Online classroom is coming soon.</strong> Login access will open at launch.</span></div>
+    </div>
+  </div>
+
+  <div class="modal" id="enrollModal" role="dialog" aria-modal="true" aria-labelledby="enrollTitle">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-panel enroll-panel">
+      <button class="modal-close" data-close-modal aria-label="Close">×</button>
+      <span class="kicker">Admissions 2026–27</span>
+      <h2 id="enrollTitle">Reserve your seat</h2>
+      <p>Share a few details and the Future Leaders team will contact you.</p>
+      <form id="enrollForm">
+        <div class="field-grid">
+          <label>Student name<input type="text" placeholder="Full name" required></label>
+          <label>Phone number<input type="tel" placeholder="+91" required></label>
+        </div>
+        <label>Choose batch<select id="batchSelect" required><option value="">Select class</option><option>Utkarsh Batch — Class 8</option><option>Navchetna Batch — Class 9</option><option>Swarnim Batch — Class 10</option><option>Pinnacle Batch — Class 11</option><option>Infinity Batch — Class 12</option></select></label>
+        <label>Learning mode<select><option>Offline classes</option><option disabled>Online — Coming Soon</option></select></label>
+        <button class="btn" type="submit">Request a Call Back <span>→</span></button>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"><span>✓</span><p><strong>Thank you!</strong><small>We’ll get in touch with you shortly.</small></p></div>
+  <script src="script.js"></script>
+</body>
+</html>
